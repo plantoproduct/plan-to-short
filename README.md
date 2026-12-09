@@ -12,16 +12,30 @@ Aplikasi desktop Windows untuk memotong video panjang menjadi klip pendek vertik
 
 ---
 
-## Unduh & Instalasi (`v1.3.0`)
+## Unduh & Instalasi (`v1.4.0`)
 
-1. Buka halaman **[Releases](https://github.com/plantoproduct/plan-to-short/releases)** dan unduh file **`Klipza_1.3.0_x64-setup.exe`**.
+1. Buka halaman **[Releases](https://github.com/plantoproduct/plan-to-short/releases)** dan unduh file **`Klipza_1.4.0_x64-setup.exe`**.
 2. Jalankan file installer dan ikuti instruksi pemasangan di layar.
 3. Buka aplikasi **Klipza**, lalu masukkan **Lisensi Key** Anda untuk aktivasi.
 4. Masuk ke menu **Pengaturan ➔ Alat Media**, pilih folder penyimpanan alat media (misalnya di Drive `D:\`), lalu pasang komponen yang dibutuhkan (`FFmpeg`, `yt-dlp`, `Pembuat transkrip` versi **CUDA GPU** untuk laptop NVIDIA, dan model teks Whisper).
 
 ---
 
-## Yang Baru di `v1.3.0`
+## Yang Baru di `v1.4.0`
+
+- **Card Hook Super Fleksibel & Gaya Baru:**
+  - Kartu Hook kini bisa diseret bebas ke posisi mana saja, dilebarkan/dipendekkan (`40%–96%`), diubah skalanya (`55%–160%`), serta mendukung pilihan gaya font, AA/Aa, italic, dan gaya baru **Mint Sharp Quote**.
+- **Mode Gaming Lebih Matang (3 Gaya + Area Kamera Bebas):**
+  - Tab **Templates** disembunyikan khusus pada proyek Gaming agar fokus ke pengaturan gameplay, dilengkapi 3 gaya (**Facecam Melayang**, **Split Atas–Bawah**, dan **Blur + Gameplay Utuh** untuk layar `9:16` dari video `16:9`).
+  - Pemilih area kamera streamer interaktif pada frame sumber + scrubber frame untuk memilih momen saat wajah terlihat jelas.
+- **Tombol Matikan Caption & Watermark Presisi:**
+  - Subtitle dapat dimatikan 1 klik (cocok untuk klip highlight gaming), ukuran watermark kini bisa diperkecil hingga `20%`, terkunci di layar saat kamera template bergerak, dan hasil ekspor `.mp4` (termasuk subtitle `16:9`) sinkron dengan preview.
+- **Manajemen Slot Lisensi & Optimasi Performa:**
+  - Fitur **Ganti / Keluar Lisensi** otomatis melepas ikatan perangkat di server, penyimpanan proyek di-debounce dengan proteksi kuota, tab Audio "Segera Hadir" dibersihkan, dan ekspor CPU memanfaatkan multi-core optimal.
+
+---
+
+## Yang Baru di `v1.3.0` (Arsip)
 
 - **Live Filter Video Frame Preview:**
   - Seluruh 16 kartu preset filter warna kini menampilkan cuplikan/thumbnail asli dari frame video Anda secara real-time dengan efek grading visual yang akurat.
